@@ -75,7 +75,7 @@ def test_full_test_numbers_match_the_canonical_run():
 def test_readme_group_table():
     s = STORED["systems"]
     labels = {"all": "All test images", "clean": "No lesion-mate in train or validation",
-              "overlap": "Lesion-mate in train or validation", "unknown": "No lesion identifier (official ISIC 2018 sets)"}
+              "overlap": "Lesion-mate in train or validation", "unknown": "Not checked (official ISIC 2018 sets)"}
     for g, label in labels.items():
         a, t = s["canonical_argmax"][g], s["canonical_thresholds"][g]
         line = (f"| {label} | {a['n']:,} | {f4(a['bacc'])} | {f4(t['bacc'])} | "
