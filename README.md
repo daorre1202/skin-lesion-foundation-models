@@ -189,6 +189,10 @@ scripts/                            verification, re-inference and analysis
 tests/                              pytest suite run by CI
 ```
 
+## Development process
+
+The training notebook, scripts, tests and documentation of this repository were written with the assistance of AI models, mainly Claude (Anthropic), from the author's specifications. The author designed the study, ran the experiments, reviewed the code and checked the reported figures against the result files. The test suite run by CI repeats part of that check, as described in [Reproduce and verify](#reproduce-and-verify).
+
 ## Licence and citation
 
 The code is released under the MIT licence. See [`CITATION.cff`](CITATION.cff).
