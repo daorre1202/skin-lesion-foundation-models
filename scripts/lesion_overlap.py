@@ -5,8 +5,8 @@ thesis repository) is by image. An image is flagged when another image of the sa
 sits in a split it should not share:
   * validation image: a lesion-mate in train
   * test image: a lesion-mate in train or validation
-Only the 10,015 HAM10000 images have a lesion identifier (HAM10000_metadata.csv). The 193
-validation and 1,512 test images of ISIC 2018 have none, so for them overlap is unknown.
+Lesion identifiers come from HAM10000_metadata.csv. The 193 validation and 1,512 test images
+of the official ISIC 2018 sets are not in it, so their overlap was not checked.
 
 Two steps:
     python -m scripts.lesion_overlap flags --metadata <HAM10000_metadata.csv> --labels-dir <folder>
