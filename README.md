@@ -164,7 +164,7 @@ python scripts/verify_results.py
 python -m pytest
 ```
 
-`scripts/verify_results.py` recomputes the canonical ensemble BACC, recalibrates both thresholds from the validation arrays, rebuilds the per-class tables and compares everything with the stored values. The tests also check the split counts, the numbers quoted in the tables and findings of this README against the stored files, the consistency of the confusion tables, the re-inference arrays, the bootstrap analysis, the lesion-overlap analysis, the notebook code hash and the SHA-256 hashes in [`results/canonical_run_2026-08-04/SHA256SUMS.txt`](results/canonical_run_2026-08-04/SHA256SUMS.txt).
+`scripts/verify_results.py` recomputes the canonical ensemble BACC, recalibrates both thresholds from the validation arrays, rebuilds the per-class tables and compares everything with the stored values. The tests also check the split counts, many of the numbers quoted in the tables and findings of this README against the stored files, the consistency of the confusion tables, the re-inference arrays, the bootstrap analysis, the lesion-overlap analysis, the notebook code hash and the SHA-256 hashes in [`results/canonical_run_2026-08-04/SHA256SUMS.txt`](results/canonical_run_2026-08-04/SHA256SUMS.txt).
 
 The re-inference needs a GPU, the images, the ground-truth CSV files and the six checkpoints (about 1.2 GB; the checkpoints are not distributed):
 
