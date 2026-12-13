@@ -77,6 +77,7 @@ def per_class_metrics(preds, labels):
     fp = cm.sum(0) - tp
     fn = cm.sum(1) - tp
     tn = cm.sum() - (tp + fp + fn)
+    # Column names are those of the CSVs the notebook stored, so both can be compared as frames.
     return pd.DataFrame({
         "Clase": CLASSES, "TP": tp, "FP": fp, "FN": fn, "TN": tn,
         "Sensibilidad": np.round(tp / np.maximum(tp + fn, 1), 4),

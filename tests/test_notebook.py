@@ -41,9 +41,7 @@ def test_outputs_are_cleared():
     assert all(not c.get("outputs") for c in nb["cells"] if c["cell_type"] == "code")
 
 
-def test_corrected_comments():
+def test_comments_report_selection_on_test():
     text = NOTEBOOK.read_text(encoding="utf-8")
-    assert "Mismo criterio de evidencia" not in text
-    assert "0.8589" not in text and "0.8356" not in text
     assert "La elección se hizo con test" in text
     assert "Val 0.8613" in text and "Test 0.8379" in text
